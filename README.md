@@ -1,36 +1,194 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# 🎮 Games Platform - Plataforma de Estadísticas y Gestión de Juegos
 
-## Getting Started
+Una plataforma web moderna desarrollada con Next.js para el seguimiento de estadísticas de juegos, gestión de biblioteca personal, recomendaciones inteligentes y notificaciones en tiempo real.
 
-First, run the development server:
+## 🚀 Características Principales
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+### 🎯 Funcionalidades Core
+
+- **📊 Estadísticas Detalladas**: Tracking completo de progreso, tiempo jugado, logros y métricas personalizadas
+- **📚 Biblioteca Personal**: Gestión de colección de juegos con categorización y filtros avanzados
+- **🔔 Notificaciones**: Sistema de notificaciones push para ofertas, lanzamientos y actualizaciones
+- **🤖 Recomendaciones IA**: Algoritmos inteligentes para sugerencias personalizadas
+- **👥 Social Features**: Seguimiento de amigos, comparación de estadísticas y actividades
+
+### 🔐 Autenticación y Usuarios
+
+- **Registro/Login seguro** con validación multi-factor
+- **Perfiles personalizables** con avatares y biografías
+- **Sistemas de privacidad** configurables
+- **Gestión de sesiones** avanzada
+
+### 📱 Experiencia de Usuario
+
+- **Diseño responsivo** optimizado para todos los dispositivos
+- **Interfaz moderna** con animaciones fluidas
+- **Tema claro/oscuro** adaptativo
+- **PWA support** para experiencia nativa
+
+## 🏗️ Arquitectura del Proyecto
+
+### 📁 Estructura de Carpetas
+
+```
+games/
+├── app/                    # App Router de Next.js 15
+│   ├── globals.css        # Estilos globales con Tailwind CSS
+│   ├── layout.tsx         # Layout principal de la aplicación
+│   ├── page.tsx           # Página principal/landing
+│   └── favicon.ico        # Favicon de la aplicación
+├── components/            # Componentes React reutilizables
+│   ├── ui/               # Componentes base de UI (botones, inputs, etc.)
+│   ├── forms/            # Componentes de formularios
+│   ├── layout/           # Componentes de layout (header, sidebar, etc.)
+│   └── game/             # Componentes específicos de juegos
+├── store/                # Estado global con Redux Toolkit
+│   ├── store.ts          # Configuración principal del store
+│   └── slices/           # Slices de Redux por funcionalidad
+│       ├── authSlice.ts  # Estado de autenticación
+│       ├── gamesSlice.ts # Estado de juegos y biblioteca
+│       └── uiSlice.ts    # Estado de UI (tema, modales, etc.)
+├── types/                # Definiciones de tipos TypeScript
+│   ├── game.ts           # Tipos relacionados con juegos
+│   ├── user.ts           # Tipos de usuario y perfil
+│   └── api.ts            # Tipos de respuestas de API
+├── lib/                  # Utilidades y configuraciones
+│   ├── utils.ts          # Utilidades generales
+│   ├── api.ts            # Cliente de API y configuración
+│   ├── auth.ts           # Lógica de autenticación
+│   └── validations.ts    # Esquemas de validación
+├── data/                 # Datos estáticos y configuraciones
+│   ├── games.json        # Catálogo base de juegos
+│   └── platforms.json    # Información de plataformas
+├── utils/                # Funciones de utilidad específicas
+├── layouts/              # Layouts específicos por sección
+├── commons/              # Recursos compartidos
+├── assets/               # Recursos estáticos (imágenes, iconos)
+├── message/              # Sistema de mensajería y notificaciones
+└── public/               # Archivos públicos estáticos
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+### 🔧 Stack Tecnológico
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+#### Frontend Core
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+- **Next.js 15** - Framework React con App Router y Turbopack
+- **React 19** - Biblioteca de UI con las últimas características
+- **TypeScript 5** - Tipado estático para mayor seguridad
+- **Tailwind CSS 4** - Framework de CSS utilitario
 
-## Learn More
+#### Estado y Gestión de Datos
 
-To learn more about Next.js, take a look at the following resources:
+- **Redux Toolkit** - Gestión de estado global simplificada
+- **React Redux** - Integración de Redux con React
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+#### UI/UX
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+- **Lucide React** - Iconografía moderna y consistente
+- **Framer Motion** - Animaciones y transiciones fluidas
+- **Class Variance Authority** - Gestión de variantes de componentes
+- **React Hot Toast** - Notificaciones toast elegantes
 
-## Deploy on Vercel
+#### Herramientas de Desarrollo
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+- **ESLint** - Linting de código con configuración Next.js
+- **PostCSS** - Procesamiento de CSS
+- **TW Animate CSS** - Animaciones adicionales para Tailwind
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+## 🚦 Estado del Proyecto
+
+### ✅ Completado
+
+- [x] Configuración inicial del proyecto
+- [x] Setup de herramientas de desarrollo
+- [x] Estructura base de carpetas
+- [x] Configuración de TypeScript y Tailwind
+
+### 🔄 En Desarrollo
+
+- [ ] Sistema de autenticación
+- [ ] Diseño de componentes UI base
+- [ ] API de gestión de juegos
+- [ ] Dashboard principal
+
+### 📋 Roadmap
+
+- [ ] Sistema de recomendaciones
+- [ ] Notificaciones push
+- [ ] Integración con APIs de juegos (Steam, Epic, etc.)
+- [ ] Features sociales
+- [ ] Aplicación móvil
+- [ ] Análisis avanzado de datos
+
+## 🛠️ Instalación y Desarrollo
+
+### Prerequisitos
+
+- Node.js 18+
+- npm/yarn/pnpm
+
+### Configuración Local
+
+```bash
+# Clonar el repositorio
+git clone https://github.com/conradojuliosisnero/typescrip-project.git
+cd games
+
+# Instalar dependencias
+npm install
+
+# Iniciar servidor de desarrollo
+npm run dev
+```
+
+La aplicación estará disponible en `http://localhost:3000`
+
+### Scripts Disponibles
+
+```bash
+npm run dev      # Servidor de desarrollo con Turbopack
+npm run build    # Build de producción
+npm run start    # Servidor de producción
+npm run lint     # Linting de código
+```
+
+## 🏢 Arquitectura de la Startup
+
+### 🎯 Propuesta de Valor
+
+Una plataforma integral que centraliza la experiencia gaming del usuario, proporcionando insights valiosos, descubrimiento de contenido y una comunidad activa.
+
+### 💼 Modelo de Negocio
+
+- **Freemium**: Funcionalidades básicas gratuitas, premium para características avanzadas
+- **Partnerships**: Colaboraciones con desarrolladores y plataformas de juegos
+- **Data Insights**: Análisis agregado y anonimizado para la industria
+
+### 🎨 Principios de Diseño
+
+- **User-First**: Experiencia de usuario como prioridad máxima
+- **Performance**: Optimización constante de velocidad y eficiencia
+- **Accessibility**: Diseño inclusivo para todos los usuarios
+- **Scalability**: Arquitectura preparada para crecimiento exponencial
+
+## 🤝 Contribución
+
+Este proyecto está en desarrollo activo. Para contribuir:
+
+1. Fork el proyecto
+2. Crea una rama para tu feature (`git checkout -b feature/AmazingFeature`)
+3. Commit tus cambios (`git commit -m 'Add some AmazingFeature'`)
+4. Push a la rama (`git push origin feature/AmazingFeature`)
+5. Abre un Pull Request
+
+## 📄 Licencia
+
+Este proyecto está bajo la Licencia MIT. Ver `LICENSE` para más detalles.
+
+## 👥 Equipo
+
+Desarrollado con ❤️ por el equipo de Games Platform
+
+---
+
+**Estado**: 🚧 En Desarrollo Activo | **Versión**: 0.1.0 | **Última Actualización**: Septiembre 2025
